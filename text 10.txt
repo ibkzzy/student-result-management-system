@@ -1,0 +1,313 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+struct Student {
+    string matricNumber;
+    string name;
+};
+
+struct Course {
+    string courseCode;
+    string courseTitle;
+};
+
+struct Result {
+    string matricNumber;
+    string courseCode;
+    int score;
+};
+
+int main() {
+    Student students[10];
+    Course courses[10];
+    Result results[10];
+
+    int studentCount = 0, courseCount = 0, resultCount = 0;
+    int choice;
+
+    do {
+        cout << "\n--- Student Result Management System ---\n";
+        cout << "1. Add Student\n";
+        cout << "2. Add Course\n";
+        cout << "3. Add Result\n";
+        cout << "4. View Results\n";
+        cout << "0. Exit\n";
+        cout << "Enter choice: ";
+        cin >> choice;
+
+        if (choice == 1) {
+            cout << "Enter Matric Number: ";
+            cin >> students[studentCount].matricNumber;
+            cout << "Enter Name: ";
+            cin.ignore();
+            getline(cin, students[studentCount].name);
+            studentCount++;
+        }
+
+        else if (choice == 2) {
+            cout << "Enter Course Code: ";
+            cin >> courses[courseCount].courseCode;
+            cout << "Enter Course Title: ";
+            cin.ignore();
+            getline(cin, courses[courseCount].courseTitle);
+            courseCount++;
+        }
+
+        else if (choice == 3) {
+            cout << "Enter Matric Number: ";
+            cin >> results[resultCount].matricNumber;
+            cout << "Enter Course Code: ";
+            cin >> results[resultCount].courseCode;
+            cout << "Enter Score: ";
+            cin >> results[resultCount].score;
+            resultCount++;
+        }
+
+        else if (choice == 4) {
+            cout << "\n--- Student Results ---\n";
+            for (int i = 0; i < resultCount; i++) {
+                cout << "Matric No: " << results[i].matricNumber
+                     << ", Course: " << results[i].courseCode
+                     << ", Score: " << results[i].score << endl;
+            }
+        }
+
+    } while (choice != 0);
+
+    return 0;
+}#include <iostream>
+#include <string>
+using namespace std;
+
+struct Student {
+    string matricNumber;
+    string name;
+};
+
+struct Course {
+    string courseCode;
+    string courseTitle;
+};
+
+struct Result {
+    string matricNumber;
+    string courseCode;
+    int score;
+};
+
+int main() {
+    Student students[10];
+    Course courses[10];
+    Result results[10];
+
+    int studentCount = 0, courseCount = 0, resultCount = 0;
+    int choice;
+
+    do {
+        cout << "\n--- Student Result Management System ---\n";
+        cout << "1. Add Student\n";
+        cout << "2. Add Course\n";
+        cout << "3. Add Result\n";
+        cout << "4. View Results\n";
+        cout << "0. Exit\n";
+        cout << "Enter choice: ";
+        cin >> choice;
+
+        if (choice == 1) {
+            cout << "Enter Matric Number: ";
+            cin >> students[studentCount].matricNumber;
+            cout << "Enter Name: ";
+            cin.ignore();
+            getline(cin, students[studentCount].name);
+            studentCount++;
+        }
+
+        else if (choice == 2) {
+            cout << "Enter Course Code: ";
+            cin >> courses[courseCount].courseCode;
+            cout << "Enter Course Title: ";
+            cin.ignore();
+            getline(cin, courses[courseCount].courseTitle);
+            courseCount++;
+        }
+
+        else if (choice == 3) {
+            cout << "Enter Matric Number: ";
+            cin >> results[resultCount].matricNumber;
+            cout << "Enter Course Code: ";
+            cin >> results[resultCount].courseCode;
+            cout << "Enter Score: ";
+            cin >> results[resultCount].score;
+            resultCount++;
+        }
+
+        else if (choice == 4) {
+            cout << "\n--- Student Results ---\n";
+            for (int i = 0; i < resultCount; i++) {
+                cout << "Matric No: " << results[i].matricNumber
+                     << ", Course: " << results[i].courseCode
+                     << ", Score: " << results[i].score << endl;
+            }
+        }
+
+    } while (choice != 0);
+
+    return 0;
+}#include <iostream>
+#include <string>
+using namespace std;
+
+struct Student {
+    string matricNumber;
+    string name;
+};
+
+struct Course {
+    string courseCode;
+    string courseTitle;
+};
+
+struct Result {
+    string matricNumber;
+    string courseCode;
+    int score;
+};
+
+int main() {
+    Student students[10];
+    Course courses[10];
+    Result results[10];
+
+    int studentCount = 0, courseCount = 0, resultCount = 0;
+    int choice;
+
+    do {
+        cout << "\n--- Student Result Management System ---\n";
+        cout << "1. Add Student\n";
+        cout << "2. Add Course\n";
+        cout << "3. Add Result\n";
+        cout << "4. View Results\n";
+        cout << "0. Exit\n";
+        cout << "Enter choice: ";
+        cin >> choice;
+
+        if (choice == 1) {
+            cout << "Enter Matric Number: ";
+            cin >> students[studentCount].matricNumber;
+            cout << "Enter Name: ";
+            cin.ignore();
+            getline(cin, students[studentCount].name);
+            studentCount++;
+        }
+
+        else if (choice == 2) {
+            cout << "Enter Course Code: ";
+            cin >> courses[courseCount].courseCode;
+            cout << "Enter Course Title: ";
+            cin.ignore();
+            getline(cin, courses[courseCount].courseTitle);
+            courseCount++;
+        }
+
+        else if (choice == 3) {
+            cout << "Enter Matric Number: ";
+            cin >> results[resultCount].matricNumber;
+            cout << "Enter Course Code: ";
+            cin >> results[resultCount].courseCode;
+            cout << "Enter Score: ";
+            cin >> results[resultCount].score;
+            resultCount++;
+        }
+
+        else if (choice == 4) {
+            cout << "\n--- Student Results ---\n";
+            for (int i = 0; i < resultCount; i++) {
+                cout << "Matric No: " << results[i].matricNumber
+                     << ", Course: " << results[i].courseCode
+                     << ", Score: " << results[i].score << endl;
+            }
+        }
+
+    } while (choice != 0);
+
+    return 0;
+}#include <iostream>
+#include <string>
+using namespace std;
+
+struct Student {
+    string matricNumber;
+    string name;
+};
+
+struct Course {
+    string courseCode;
+    string courseTitle;
+};
+
+struct Result {
+    string matricNumber;
+    string courseCode;
+    int score;
+};
+
+int main() {
+    Student students[10];
+    Course courses[10];
+    Result results[10];
+
+    int studentCount = 0, courseCount = 0, resultCount = 0;
+    int choice;
+
+    do {
+        cout << "\n--- Student Result Management System ---\n";
+        cout << "1. Add Student\n";
+        cout << "2. Add Course\n";
+        cout << "3. Add Result\n";
+        cout << "4. View Results\n";
+        cout << "0. Exit\n";
+        cout << "Enter choice: ";
+        cin >> choice;
+
+        if (choice == 1) {
+            cout << "Enter Matric Number: ";
+            cin >> students[studentCount].matricNumber;
+            cout << "Enter Name: ";
+            cin.ignore();
+            getline(cin, students[studentCount].name);
+            studentCount++;
+        }
+
+        else if (choice == 2) {
+            cout << "Enter Course Code: ";
+            cin >> courses[courseCount].courseCode;
+            cout << "Enter Course Title: ";
+            cin.ignore();
+            getline(cin, courses[courseCount].courseTitle);
+            courseCount++;
+        }
+
+        else if (choice == 3) {
+            cout << "Enter Matric Number: ";
+            cin >> results[resultCount].matricNumber;
+            cout << "Enter Course Code: ";
+            cin >> results[resultCount].courseCode;
+            cout << "Enter Score: ";
+            cin >> results[resultCount].score;
+            resultCount++;
+        }
+
+        else if (choice == 4) {
+            cout << "\n--- Student Results ---\n";
+            for (int i = 0; i < resultCount; i++) {
+                cout << "Matric No: " << results[i].matricNumber
+                     << ", Course: " << results[i].courseCode
+                     << ", Score: " << results[i].score << endl;
+            }
+        }
+
+    } while (choice != 0);
+
+    return 0;
+}
